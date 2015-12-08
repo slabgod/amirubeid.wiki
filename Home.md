@@ -1,1 +1,1 @@
-Welcome to the amirubeid wiki!
+[This is Amir](https://i.ytimg.com/vi/vXRxQSeDDgM/hqdefault.jpg)
