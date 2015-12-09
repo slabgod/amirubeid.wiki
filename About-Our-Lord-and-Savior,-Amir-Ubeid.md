@@ -2,6 +2,8 @@ Amir Ubeid is an mythical Kthulu god that reigns  in the hight, heavenly kingdom
 
 [Amir](http://lemonparty.org)
 
+[For more about our Creator](https://v.cdn.vine.co/r/avatars/2AF1825F15994094039378837504_160bebf5e6d.3.4_t0JxW_qXIK1tb6OXeEjuj55.3lrf6rIVzNWu6xe2ig2rvLUIQdpI3IdfEU_o24g6.jpg?versionId=S7OCZncmhyB1ahIy1uqK6MeRTilV16bp)
+
 Amir Ubeid was born on the lowly night of July 4, 1767 when the Declaration of Independence was signed and the country currently known as the United States of America was formed. Later in the year of 2028, when all land masses would come together to form the New California Republic.
 
 Fallout 4 looks and plays significantly better than Fallout 3, which is not a knock on Fallout 3 (now seven years old). Playing on the Xbox One, I tested Fallout 4 on both a 48-inch HD Samsung TV (five years old) and a 78-inch 4K Samsung TV (brand new).
