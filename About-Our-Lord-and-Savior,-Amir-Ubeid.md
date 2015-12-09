@@ -6,12 +6,6 @@ Amir Ubeid was born on the lowly night of July 4, 1767 when the Declaration of I
 
 Fallout 4 looks and plays significantly better than Fallout 3, which is not a knock on Fallout 3 (now seven years old). Playing on the Xbox One, I tested Fallout 4 on both a 48-inch HD Samsung TV (five years old) and a 78-inch 4K Samsung TV (brand new).
 
-FURTHER READING
-
-
-FALLOUT 4 REVIEW: CHECK YOUR NEXT-GEN EXPECTATIONS AT THE VAULT DOOR
-Pacing and plotting issues hamper the best content in this incredibly huge quest.
-Performance is better than Fallout 3 was at its release, but Fallout 4 is not without its glitches, particularly in the clipping department. I was saved from being totally annihilated by a Sentry Bot simply because it got stuck on a rock and I ran away. Once, I got stuck in a pile of car parts while in Power Armor. I couldn't get out. Autosave to the rescue.
 The overall environment looks terrific. Downtown Boston is more colorful than the Capitol Wasteland, and its outskirts have more foliage. The environment exhibits changing weather, from storms to fallout to fog. The visual glitches that pop up don't bother me much, in part because I expect they will be fixed quickly. As for what won't be changed, yes, some of the scenery is bland and some of it is repetitive. But I think that's an acceptable trade-off. I can't think of any game this packed with content that doesn't reuse textures and buildings to some degree, and I'd rather have 100+ hours of repeatable gameplay than a world constrained by new art.
 
 The world of Fallout 4 is massive compared to Fallout 3, and Fallout 3 was breathtaking in its expanse. I've read reviews that say that the new graphics are unacceptable, but I can't agree. The graphics could be better, sure, but nothing about the game's visual design has diminished my enjoyment.
@@ -33,7 +27,6 @@ Where V.A.T.S. might have saved you in the past by giving you a ton of time to c
 Another quick point about V.A.T.S.: luck is now useful to cultivate, as you can choose when to apply a critical hit while in V.A.T.S. It's a nice touch that can save your hide.
 
 The D-Pad also sports a deeper favorite items system, allowing you to store multiple items in each direction. I found this extremely useful; I used "Right" for handguns, "Left" for rifles (with the sniper rifle far left), and "Up" for close-quarter weapons. I then stashed my aids in the "Down" menu and found that I simply didn't need to get into the Pip-Boy as often. These tweaks make the game that much more viable as a first-person shooter.
-
 
          
 The new SPECIAL system is also an improvement. Our official review saw it as confusing and unnecessarily complex, but I actually feel that it is simplified from previous incarnations. And while you do have fewer points to spend at each level (one instead of two, usually), I think this ultimately adds up to a better experience. In Fallout 3, it was often the case that you would just pick the best perks from the small handful that had been unlocked. You had to wait for level increases and other boosts before other perks were even available to ponder. This new system provides a lot more flexibility in character development, allowing you to see all of the options and the effects, even letting you to put extra points into the perks. When I first played Fallout 3, I remember being confused about how I should develop my character. Now I can look at the new, illuminating visual presentation of SPECIAL and perks and easily chart where I want to go next.
